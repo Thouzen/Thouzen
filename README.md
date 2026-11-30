@@ -19,7 +19,7 @@
     </a>
   </p>
 
-<!-- GitHub temasına göre (Dark/Light) otomatik renk değiştiren ikon seti -->
+
 <br>
 
 <p align="center">
