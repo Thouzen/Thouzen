@@ -19,19 +19,6 @@
     </a>
   </p>
 
-</div>
-
----
-
-### 🚀 Currently Working On
-- 🔭 **[Proje Adı]**: Öğrencilerin günlük iş akışını hızlandıran açık kaynaklı bir CLI / web aracı geliştiriyorum.
-- 🌱 Şu sıralar **sistem tasarımı (system design)** ve **yapay zeka ajanları** üzerine derinleşiyorum.
-- 🤝 Açık kaynak geliştirici araçlarına ve mikro-SaaS projelerine katkı sağlamaya açığım.
-
----
-
-### 🔧 Tech I’m Using
-
 <!-- GitHub temasına göre (Dark/Light) otomatik renk değiştiren ikon seti -->
 <br>
 
